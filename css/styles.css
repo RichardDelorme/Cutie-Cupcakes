@@ -35,9 +35,9 @@ header {
 
 header .site-hero-image {
     display: block;
-    width: 75% !important;
+    width: 100% !important;
     max-width: 100% !important;
-    height: 270px !important;
+    height: auto !important;
     max-height: 270px !important;
     object-fit: cover;
     object-position: center;
