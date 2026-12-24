@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Build Your Own Cupcake | Cutie Cupcakes</title>
+</head>
+
+<body>
+
+<header>
+    <img class="site-hero-image" src="images/cupcakes-hero.png" alt="Cutie Cupcakes illustrated banner">
+</header>
+
+<nav>
+    <a href="index-cutie-cupcakes-final.html">Home</a> |
+    <a href="index-cutie-cupcakes-final.html#menu">Menu</a> |
+    <a href="build.html">Build</a> |
+    <a href="index-cutie-cupcakes-final.html#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="build">
+    <h2>Build Your Own Cupcake!</h2>
+
+    <p>Choose your favourite cake, icing and toppings to create your perfect cupcake.</p>
+
+    <div class="cupcake-builder">
+
+        <div class="cupcake-preview">
+            <h3>Your Cupcake</h3>
+
+            <div id="cupcake-display">
+				<img id="cake-layer" src="images/cake-vanilla.png" alt="Vanilla cupcake base">
+				<img id="icing-layer" src="images/icing-vanilla.png" alt="Vanilla icing" style="display: none;">
+				<img id="topping-layer" src="images/topping-sprinkles.png" alt="Rainbow sprinkles" style="display: none;">
+			</div>
+        </div>
+
+        <div class="cupcake-options">
+
+            <h3>Choose Your Cake</h3>
+            <button type="button" onclick="changeCake('vanilla')">Vanilla</button>
+            <button type="button" onclick="changeCake('chocolate')">Chocolate</button>
+            <button type="button" onclick="changeCake('strawberry')">Strawberry</button>
+
+            <h3>Choose Your Icing</h3>
+            <button type="button" onclick="changeIcing('vanilla')">Vanilla</button>
+            <button type="button" onclick="changeIcing('chocolate')">Chocolate</button>
+            <button type="button" onclick="changeIcing('strawberry')">Strawberry</button>
+
+            <h3>Choose Your Topping</h3>
+            <button type="button" onclick="changeTopping('sprinkles')">Rainbow Sprinkles</button>
+            <button type="button" onclick="changeTopping('chocolate')">Chocolate Shavings</button>
+            <button type="button" onclick="changeTopping('cookies')">Mini Cookies</button>
+
+            <h3>Quantity</h3>
+            <input type="number" id="cupcake-quantity" value="1" min="1" max="99">
+
+            <button type="button" onclick="addToCart()">Add to Cart</button>
+
+        </div>
+    </div>
+
+    <div id="shopping-cart">
+        <h3>Your Shopping Cart</h3>
+        <p>Items in cart: <span id="cart-count">0</span></p>
+        <div id="cart-items"></div>
+        <h3>Total: $<span id="cart-total">0.00</span></h3>
+
+        <button type="button" id="checkout-button" onclick="goToCheckout()" disabled>
+            Go to Checkout
+        </button>
+		<button type="button" onclick="clearCart()">
+			Clear Cart & Reset Builder
+		</button>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Instagram | TikTok | Facebook</p>
+    <p>&copy; 2026 Cutie Cupcakes</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
